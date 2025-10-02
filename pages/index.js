@@ -15,7 +15,7 @@ export default function Home() {
           <div className="chip">Focus on the Stage</div>
           <h1>27 Years of Experiences</h1>
           <p>Trusted, premium sound & light solutions for unforgettable events. From campuses to concerts, we deliver clarity, power and precision.</p>
-          <div style={{ display: 'flex', gap: 12 }}>
+          <div className="btn-row" style={{ display: 'flex', gap: 12 }}>
             <a className="btn" href="/services">View Services</a>
             <a className="btn secondary" href="/contact">Contact Us</a>
           </div>
